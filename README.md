@@ -20,3 +20,5 @@ The document describes the planned logic: connect over SSH (Netmiko), check inte
 Cisco Packet Tracer, OSPF, VLANs, Python (design stage).
 
 Author: Mahmoud Awad El Shahat, Network Security and IT Infrastructure graduate, Egypt.
+
+Contact: awadmahmoud5040@gmail.com | https://linkedin.com/in/mahmoudawadelshahat
